@@ -9,8 +9,6 @@ export function getLineTotalSatang(
     product: Product,
     quantity: number,
 ): number | null {
-    {
-        // ตรวจว่า available เป็น true
         if (!product.available) {
             return null;
         }
