@@ -4,13 +4,13 @@ This file is one replaceable checkpoint for another AI agent or session. It does
 
 ## Current checkpoint
 
-- **Task/status:** Student starter ready for an instructor-assigned task; no implementation task is active.
-- **Scope:** Two independent packages, `microservices/` and `web/`; shared English documentation.
-- **Branch:** Expected `main`; verify the actual checkout before working.
-- **Changes in progress:** None carried forward from the documentation refresh.
-- **Verification:** Documentation baseline reviewed on 2026-10-09; see [CR-0001](archive/0001-documentation-baseline.md). This was a documentation-only change; no new runtime pass is claimed.
-- **Blockers:** None for the documentation baseline. Package/runtime checks and skill discovery must be established in the environment used for the next task.
-- **Next action:** Read the user's task, verify the checkout below, select paths with [codemap](codemap.md), then follow the relevant testing and skill rules.
+- **Task/status:** Formatted the Week 7 authentication and authorization results in the user-selected record, following the provided example.
+- **Scope:** Microservices documentation only for the current task.
+- **Branch:** `main`; last observed commit: `081056064688726121638c5c5186bf5cebc05383`.
+- **Changes in progress:** Current task reformatted `docs/microservices/act-3_บอส_38.md` into the example's summary table, terminal evidence and observed-results sections. Earlier uncommitted implementation files and other worktree changes remain; preserve them.
+- **Verification:** `bun test test/auth.test.ts` passed 4 tests; `bun run check` passed lint, typecheck and 15 tests. Five curl cases (unauthenticated/unknown-session resources, buyer resources, buyer/admin audit) returned expected status/body on locally started servers on ports 31371/31372.
+- **Blockers/limitations:** Environment reports Bun 1.2.16 while `microservices/package.json` pins 1.4.2; checks passed but have not been verified using the pinned Bun version.
+- **Next action:** Keep the runtime-version limitation visible; rerun `bun run check` with Bun 1.4.2 when available before treating the pinned-toolchain gate as verified.
 
 ## Resume
 
