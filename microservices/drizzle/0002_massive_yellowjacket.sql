@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `order_items_order_id_unique` ON `order_items` (`order_id`);
